@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The evidence — Maimonides' Rule Redux</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="nav-wrap">
+  <a class="brand" href="index.html">MAIMONIDES' <span>RULE REDUX</span></a><button class="menu-toggle" aria-expanded="false" aria-label="Open navigation">☰</button>
+  <nav class="nav-links"><a href="index.html">The question</a><a href="rule.html">The rule</a><a class="active" href="evidence.html">The evidence</a><a href="quiz.html">Test yourself</a></nav>
+</div></header>
+<main>
+  <div class="page-heading"><div class="eyebrow">03 · Compare the findings</div><h1>What does the evidence tell us?</h1>
+    <p class="lede">We compare selected estimates from the original 1999 study, the 2019 reassessment and our own regression-discontinuity analysis.</p>
+  </div>
+  <section class="section" style="margin-top:0">
+    <div class="section-intro"><h2>Five estimates, side by side</h2><p>Switch between reading and mathematics. The table keeps all five selected specifications visible so that the studies can be compared directly.</p></div>
+    <div class="panel">
+      <div class="chart-controls"><strong>Selected estimates from the three analyses</strong><span class="muted small">All supplied results shown together</span></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Study / specification</th><th>Outcome</th><th>Estimate</th><th>Std. error</th><th>Statistical significance</th></tr></thead>
+        <tbody id="results-body"></tbody>
+      </table></div>
+      <p class="chart-note">The outcome labels for the four published-paper estimates are marked for confirmation because the supplied coefficients were not identified as reading or mathematics. *Significance is assessed using an approximate two-sided 5% normal critical value (|estimate / SE| &gt; 1.96), calculated from the supplied coefficient and standard error.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-intro"><h2>How precise are the estimates?</h2><p>The dot shows the estimated coefficient. The horizontal line shows an approximate 95% confidence interval. The vertical line marks zero.</p></div>
+    <div class="panel">
+      <div class="chart-controls"><strong>Coefficient plot</strong><span class="muted small">All supplied estimates</span></div>
+      <svg id="coefficient-chart" class="chart" role="img" aria-label="Coefficient estimates with confidence intervals"></svg>
+      <p id="chart-caption" class="chart-note"></p>
+      <div class="muted small">Study colours: <span class="study-label"><i class="dot dot-1999"></i>1999</span> &nbsp; <span class="study-label"><i class="dot dot-2019"></i>2019</span> &nbsp; <span class="study-label"><i class="dot dot-ours"></i>Our RD</span></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-intro"><h2>What is our own RD estimate?</h2><p>Our baseline regression uses a linear specification and a bandwidth of ±5 around the cutoff.</p></div>
+    <div class="cards">
+      <article class="card"><div class="eyebrow">First stage</div><div class="number">−3.558</div><p>Standard error: 1.481 · N = 503</p><p class="sig">Significant at approximately 5%</p></article>
+      <article class="card"><div class="eyebrow">Reading</div><div class="number">−0.331</div><p>Standard error: 0.426</p><p class="nonsig">Not statistically significant at 5%</p></article>
+      <article class="card"><div class="eyebrow">Mathematics</div><div class="number">−0.276</div><p>Standard error: 0.549</p><p class="nonsig">Not statistically significant at 5%</p></article>
+    </div>
+    <p class="muted small">The first-stage coefficient describes the relationship between the instrument and actual class size; it is not an estimated effect on test scores. The first-stage significance label uses the same approximate normal 5% calculation.</p>
+  </section>
+  <section class="section">
+    <div class="callout"><strong>How to read statistical significance:</strong> An estimate can be negative or positive without being statistically distinguishable from zero. A confidence interval that crosses zero indicates that the data do not rule out a zero effect at the corresponding confidence level. Statistical significance is not the same as economic or educational importance.</div>
+  </section>
+  <section class="section">
+    <h2>Notes on comparability</h2>
+    <details><summary>Which specifications are included?</summary><p>Angrist and Lavy (1999): fifth-grade 2SLS specifications 3 and 9. Maimonides' Rule Redux (2019): November-based enrolment 2SLS specifications 3 and 7. Our analysis: the first, baseline RD regression (linear specification, bandwidth ±5), not the robustness checks.</p></details>
+    <details><summary>What do the standard errors tell us?</summary><p>Standard errors quantify uncertainty around an estimate. Smaller standard errors generally imply more precise estimates. The chart uses estimate ± 1.96 × standard error as an approximate 95% confidence interval.</p></details>
+  </section>
+</main>
+<footer class="footer">Maimonides' Rule Redux · Interactive research project · 2026</footer><script src="script.js"></script>
+</body></html>

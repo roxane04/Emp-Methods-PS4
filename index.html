@@ -1,27 +1,56 @@
-
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Maimonides' Rule Redux</title>
-  </head>
-
-  <body>
-    <h1>Maimonides' Rule Redux</h1>
-    <p>An empirical analysis of class size.</p>
-
-    <table>
-  <tr>
-    <th>Study</th>
-    <th>Year</th>
-  </tr>
-  <tr>
-    <td>Angrist & Lavy</td>
-    <td>1999</td>
-  </tr>
-  <tr>
-    <td>Angrist et al.</td>
-    <td>2019</td>
-  </tr>
-</table>
-  </body>
-</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maimonides' Rule Redux — The research question</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="nav-wrap">
+  <a class="brand" href="index.html">MAIMONIDES' <span>RULE REDUX</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-label="Open navigation">☰</button>
+  <nav class="nav-links">
+    <a class="active" href="index.html">The question</a><a href="rule.html">The rule</a><a href="evidence.html">The evidence</a><a href="quiz.html">Test yourself</a>
+  </nav>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">An interactive research story</div>
+        <h1>Does smaller class size improve student performance?</h1>
+        <p class="lede">A closer look at the evidence behind Maimonides' Rule — and what happens when researchers revisit the original findings.</p>
+        <div class="actions"><a class="btn" href="rule.html">Explore the rule <span>→</span></a><a class="btn secondary" href="evidence.html">See the evidence</a></div>
+      </div>
+      <aside class="hero-note">
+        <div class="pill">THE CENTRAL QUESTION</div>
+        <p>When a school has more students than a class-size limit allows, it may need to create another class. Can this institutional rule help researchers understand the effect of class size on learning?</p>
+        <div class="big">40</div><div class="muted">The illustrative maximum class size in the rule</div>
+      </aside>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-intro"><div class="eyebrow">The research in brief</div><h2>Why should we care about class size?</h2>
+      <p>Smaller classes may allow teachers to give students more attention. But class size is not randomly assigned: schools with smaller classes may differ in many other ways. This makes it difficult to isolate the effect of class size itself.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="number">01</div><h3>The original idea</h3><p>Angrist and Lavy (1999) used Maimonides' Rule as a source of variation in class size to study student achievement.</p></article>
+      <article class="card"><div class="number">02</div><h3>A reassessment</h3><p>The 2019 paper, <em>Maimonides' Rule Redux</em>, revisited the evidence and questioned how reliably the rule predicts actual class size.</p></article>
+      <article class="card"><div class="number">03</div><h3>Our analysis</h3><p>We replicate selected results and estimate a regression-discontinuity model using the fifth-grade data and our chosen specifications.</p></article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="callout"><strong>What you will discover:</strong> First, experiment with the class-size rule. Then compare estimates from the 1999 paper, the 2019 reassessment and our own regression. The aim is to understand not only what the estimates say, but also how much confidence we can place in them.</div>
+  </section>
+  <section class="section">
+    <div class="eyebrow">How to navigate</div><h2>Four steps through the research</h2>
+    <div class="cards">
+      <article class="card"><h3>01 · The question</h3><p>Understand the research motivation and the challenge of measuring class-size effects.</p><a href="index.html">You are here →</a></article>
+      <article class="card"><h3>02 · The rule</h3><p>Add students and watch the classroom allocation change when a threshold is crossed.</p><a href="rule.html">Try the simulator →</a></article>
+      <article class="card"><h3>03 · The evidence</h3><p>Compare coefficients, uncertainty and statistical significance across studies.</p><a href="evidence.html">Explore the results →</a></article>
+    </div>
+  </section>
+</main>
+<footer class="footer">Maimonides' Rule Redux · Interactive research project · 2026</footer>
+<script src="script.js"></script>
+</body></html>

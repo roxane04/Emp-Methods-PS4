@@ -39,11 +39,19 @@ function renderClassroom() {
     const mini = document.createElement('div');
     mini.className = 'students-mini';
     for (let i = 0; i < size; i++) {
-      const student = document.createElement('span');
-      student.textContent = '●';
-      student.style.color = index % 2 === 0 ? 'var(--blue)' : 'var(--rust)';
-      student.setAttribute('aria-label', 'Student');
-      mini.appendChild(student);
+     const student = document.createElement('span');
+     student.className = 'student-avatar';
+     student.style.color = index % 2 === 0 ? 'var(--blue)' : 'var(--rust)';
+
+     student.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="currentColor">
+       <circle cx="12" cy="7.5" r="4"/>
+       <path d="M3.5 21c0-4.7 3.8-8 8.5-8s8.5 3.3 8.5 8z"/>
+      </svg>
+`;
+
+     student.setAttribute('aria-label', 'Student');
+     mini.appendChild(student);
     }
     card.append(head, mini);
     classroomContainer.appendChild(card);

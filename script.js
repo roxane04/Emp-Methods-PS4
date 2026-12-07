@@ -35,7 +35,7 @@ function renderClassroom() {
     card.className = 'classroom';
     const head = document.createElement('div');
     head.className = 'classroom-head';
-    head.innerHTML = `<strong>Class ${index + 1} · ${size} students</strong><span class="teacher" title="One teacher">/span>`;
+    head.innerHTML = `<strong>Class ${index + 1} · ${size} students</strong><span class="teacher">1 teacher</span>`;
     const mini = document.createElement('div');
     mini.className = 'students-mini';
     for (let i = 0; i < size; i++) {

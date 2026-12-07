@@ -81,7 +81,7 @@ p { color: #555a53; }
 .classroom-head strong { font-size:.92rem; }
 .teacher { color:var(--rust); font-size:1.3rem; }
 .students-mini { display:grid; grid-template-columns:repeat(8,1fr); gap:6px; margin-top:14px; }
-.students-mini span { display:block; text-align:center; font-size:1.1rem; }
+.students-mini span { display:block; text-align:center; font-size:1.4rem; }
 .rule-status { margin-top:17px; background:var(--blue-soft); border-radius:11px; padding:15px 17px; color:#40596e; }
 .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; }
 table { width:100%; border-collapse:collapse; background:#fff; min-width:690px; }

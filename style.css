@@ -77,9 +77,22 @@ p { color: #555a53; }
 @keyframes pop { from { transform:scale(.5); opacity:0; } to { transform:scale(1); opacity:1; } }
 .classrooms { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:18px; }
 .classroom { border:1px solid var(--line); border-radius:13px; padding:16px; background:#fcfcfa; }
-.classroom-head { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.classroom-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
 .classroom-head strong { font-size:.92rem; }
-.teacher { color:var(--rust); font-size:1.3rem; }
+.teacher {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #f1f1ec;
+  padding: 4px 9px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
 .students-mini { display:grid; grid-template-columns:repeat(8,1fr); gap:6px; margin-top:14px; }
 .students-mini .student-avatar {
   display: flex;

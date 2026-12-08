@@ -91,7 +91,7 @@ function renderEvidence() {
   tbody.innerHTML = '';
   evidence.forEach(row => {
     const tr = document.createElement('tr');
-    const status = isSignificant(row) ? '<span class="sig">Significant*</span>' : '<span class="nonsig">Not significant</span>';
+    const status = isSignificant(row) ? '<span class="sig">Significant</span>' : '<span class="nonsig">Not significant</span>';
     tr.innerHTML = `<td><span class="study-label"><i class="dot dot-${row.group}"></i>${row.study}</span><br><span class="muted">${row.spec}</span></td><td>${row.outcome}</td><td><strong>${fmt(row.estimate)}</strong></td><td>${row.se.toFixed(3)}</td><td>${status}</td>`;
     tbody.appendChild(tr);
   });

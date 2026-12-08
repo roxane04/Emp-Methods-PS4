@@ -109,7 +109,30 @@ function renderEvidence() {
     markup += `<line x1="${x(lo)}" y1="${y}" x2="${x(hi)}" y2="${y}" stroke="${colors[r.group]}" stroke-width="3" stroke-linecap="round"/>`;
     markup += `<line x1="${x(lo)}" y1="${y-5}" x2="${x(lo)}" y2="${y+5}" stroke="${colors[r.group]}" stroke-width="2"/>`;
     markup += `<line x1="${x(hi)}" y1="${y-5}" x2="${x(hi)}" y2="${y+5}" stroke="${colors[r.group]}" stroke-width="2"/>`;
-    markup += `<circle cx="${x(r.estimate)}" cy="${y}" r="5.5" fill="${colors[r.group]}" stroke="#fff" stroke-width="1.5"><title>${r.short}: ${r.estimate}, SE ${r.se}</title></circle>`;
+    const loText = (r.estimate - 1.96 * r.se).toFixed(3);
+    const hiText = (r.estimate + 1.96 * r.se).toFixed(3);
+    const significance = isSignificant(r) ? 'Statistically significant at 5%' : 'Not statistically significant at 5%';
+
+    markup += `
+     <circle 
+      cx="${x(r.estimate)}" 
+      cy="${y}" 
+      r="5.5" 
+      fill="${colors[r.group]}" 
+      stroke="#fff" 
+      stroke-width="1.5"
+      style="cursor:pointer"
+     >
+     <title>
+${r.study}
+${r.spec}
+Outcome: ${r.outcome}
+Estimate: ${r.estimate.toFixed(3)}
+Standard error: ${r.se.toFixed(3)}
+95% CI: [${loText}, ${hiText}]
+${significance}
+    </title>
+  </circle>`;
   });
   [-1.5,-1.0,-0.5,0,0.5].forEach(t => {
     markup += `<text x="${x(t)}" y="320" text-anchor="middle" font-size="12" fill="#72766f">${t.toFixed(1)}</text>`;

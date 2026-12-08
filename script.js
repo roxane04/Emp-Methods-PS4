@@ -73,10 +73,10 @@ renderClassroom();
 // Significance is calculated using the approximate normal 5% threshold |estimate / SE| > 1.96.
 
 const evidence = [
-  { study: 'Angrist & Lavy (1999)', short: '1999 · Spec. 3', spec: '5th grade · 2SLS specification 3', outcome: 'Outcome label to confirm', estimate: -0.260, se: 0.081, group: '1999' },
-  { study: 'Angrist & Lavy (1999)', short: '1999 · Spec. 9', spec: '5th grade · 2SLS specification 9', outcome: 'Outcome label to confirm', estimate: -0.261, se: 0.113, group: '1999' },
-  { study: 'Maimonides’ Rule Redux (2019)', short: '2019 · Spec. 3', spec: 'November-based enrolment · 2SLS specification 3', outcome: 'Outcome label to confirm', estimate: -0.0299, se: 0.0329, group: '2019' },
-  { study: 'Maimonides’ Rule Redux (2019)', short: '2019 · Spec. 7', spec: 'November-based enrolment · 2SLS specification 7', outcome: 'Outcome label to confirm', estimate: 0.0158, se: 0.0436, group: '2019' },
+  { study: 'Angrist & Lavy (1999)', short: '1999 · Spec. 3', spec: '5th grade · 2SLS specification 3', outcome: 'Reading', estimate: -0.260, se: 0.081, group: '1999' },
+  { study: 'Angrist & Lavy (1999)', short: '1999 · Spec. 9', spec: '5th grade · 2SLS specification 9', outcome: 'Mathematics', estimate: -0.261, se: 0.113, group: '1999' },
+  { study: 'Maimonides’ Rule Redux (2019)', short: '2019 · Spec. 3', spec: 'November-based enrolment · 2SLS specification 3', outcome: 'Reading', estimate: -0.0299, se: 0.0329, group: '2019' },
+  { study: 'Maimonides’ Rule Redux (2019)', short: '2019 · Spec. 7', spec: 'November-based enrolment · 2SLS specification 7', outcome: 'Mathematics', estimate: 0.0158, se: 0.0436, group: '2019' },
   { study: 'Our analysis', short: 'Our RD · Reading', spec: 'Baseline RD · linear · bandwidth ±5', outcome: 'Reading', estimate: -0.331, se: 0.426, group: 'ours' },
   { study: 'Our analysis', short: 'Our RD · Mathematics', spec: 'Baseline RD · linear · bandwidth ±5', outcome: 'Mathematics', estimate: -0.276, se: 0.549, group: 'ours' }
 ];

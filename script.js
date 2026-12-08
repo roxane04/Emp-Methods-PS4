@@ -130,6 +130,7 @@ function renderEvidence() {
   markup += `<line x1="${left}" y1="300" x2="${right}" y2="300" stroke="#c9c8c1"/>`;
   svg.setAttribute('viewBox', '0 0 740 335');
   svg.innerHTML = markup;
+  
   // Interactive coefficient tooltips
 const tooltip = document.getElementById('chart-tooltip');
 
@@ -149,10 +150,10 @@ svg.querySelectorAll('.estimate-dot').forEach(dot => {
     const scaleY = chartRect.height / 335;
 
     let left = Number(dot.getAttribute('cx')) * scaleX
-      + chartRect.left - containerRect.left + 12;
+      + chartRect.left - containerRect.left + 5;
 
     let topPosition = Number(dot.getAttribute('cy')) * scaleY
-      + chartRect.top - containerRect.top - 15;
+      + chartRect.top - containerRect.top - 5;
 
     if (left + tooltip.offsetWidth > containerRect.width) {
       left -= tooltip.offsetWidth + 24;

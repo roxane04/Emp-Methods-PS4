@@ -150,10 +150,10 @@ svg.querySelectorAll('.estimate-dot').forEach(dot => {
     const scaleY = chartRect.height / 335;
 
     let left = Number(dot.getAttribute('cx')) * scaleX
-      + chartRect.left - containerRect.left + 10;
+      + chartRect.left - containerRect.left + 30;
 
     let topPosition = Number(dot.getAttribute('cy')) * scaleY
-      + chartRect.top - containerRect.top + 5;
+      + chartRect.top - containerRect.top + 15;
 
     if (left + tooltip.offsetWidth > containerRect.width) {
       left -= tooltip.offsetWidth + 24;

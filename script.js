@@ -133,6 +133,46 @@ function renderEvidence() {
   markup += `<line x1="${left}" y1="300" x2="${right}" y2="300" stroke="#c9c8c1"/>`;
   svg.setAttribute('viewBox', '0 0 740 335');
   svg.innerHTML = markup;
+  // Interactive coefficient tooltips
+const tooltip = document.getElementById('chart-tooltip');
+
+svg.querySelectorAll('.estimate-dot').forEach(dot => {
+  dot.addEventListener('mouseenter', () => {
+    const r = evidence[Number(dot.dataset.index)];
+
+    tooltip.innerHTML = `
+      <div>Estimate: <strong>${fmt(r.estimate)}</strong></div>
+      <div>Std. error: <strong>${r.se.toFixed(3)}</strong></div>
+    `;
+
+    const chartRect = svg.getBoundingClientRect();
+    const containerRect = svg.parentElement.getBoundingClientRect();
+
+    const scaleX = chartRect.width / 740;
+    const scaleY = chartRect.height / 335;
+
+    let left = Number(dot.getAttribute('cx')) * scaleX
+      + chartRect.left - containerRect.left + 12;
+
+    let topPosition = Number(dot.getAttribute('cy')) * scaleY
+      + chartRect.top - containerRect.top - 15;
+
+    tooltip.style.display = 'block';
+
+    if (left + tooltip.offsetWidth > containerRect.width) {
+      left -= tooltip.offsetWidth + 24;
+    }
+
+    tooltip.style.left = `${Math.max(5, left)}px`;
+    tooltip.style.top = `${Math.max(5, topPosition)}px`;
+
+    tooltip.classList.add('visible');
+  });
+
+  dot.addEventListener('mouseleave', () => {
+    tooltip.classList.remove('visible');
+  });
+});
   const chartCaption = document.getElementById('chart-caption');
   if (chartCaption) chartCaption.textContent = 'All estimates are shown. Points are coefficients; bars are approximate 95% confidence intervals (estimate ± 1.96 × standard error).';
 }

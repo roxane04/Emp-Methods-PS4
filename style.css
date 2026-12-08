@@ -139,6 +139,9 @@ details p { margin-bottom:0; }
   .cards { grid-template-columns:1fr; }
   .student-grid { grid-template-columns:repeat(8,minmax(18px,1fr)); }
 }
+.chart-container {
+  position: relative;
+}
 /* Compact coefficient tooltip */
 
 .chart-tooltip {

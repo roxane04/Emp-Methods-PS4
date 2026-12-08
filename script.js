@@ -118,7 +118,7 @@ function renderEvidence() {
   svg.setAttribute('viewBox', '0 0 740 335');
   svg.innerHTML = markup;
   const chartCaption = document.getElementById('chart-caption');
-  if (chartCaption) chartCaption.textContent = 'All estimates are shown. Points are coefficients; bars are approximate 95% confidence intervals (estimate ± 1.96 × standard error). The outcome labels for the four published-paper estimates still need confirmation.';
+  if (chartCaption) chartCaption.textContent = 'All estimates are shown. Points are coefficients; bars are approximate 95% confidence intervals (estimate ± 1.96 × standard error).';
 }
 
 renderEvidence();

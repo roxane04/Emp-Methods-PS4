@@ -157,8 +157,6 @@ svg.querySelectorAll('.estimate-dot').forEach(dot => {
     let topPosition = Number(dot.getAttribute('cy')) * scaleY
       + chartRect.top - containerRect.top - 15;
 
-        tooltip.classList.add('visible');
-
     if (left + tooltip.offsetWidth > containerRect.width) {
       left -= tooltip.offsetWidth + 24;
     }

@@ -145,7 +145,7 @@ details p { margin-bottom:0; }
 /* Compact coefficient tooltip */
 
 .chart-tooltip {
-  position: fixed;
+  position: absolute;
   display: none;
   z-index: 10;
   background: #fff;

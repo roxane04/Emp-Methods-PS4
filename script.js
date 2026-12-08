@@ -114,25 +114,18 @@ function renderEvidence() {
     const significance = isSignificant(r) ? 'Statistically significant at 5%' : 'Not statistically significant at 5%';
 
     markup += `
-     <circle 
-      cx="${x(r.estimate)}" 
-      cy="${y}" 
-      r="5.5" 
-      fill="${colors[r.group]}" 
-      stroke="#fff" 
-      stroke-width="1.5"
-      style="cursor:pointer"
-     >
-     <title>
-${r.study}
-${r.spec}
-Outcome: ${r.outcome}
-Estimate: ${r.estimate.toFixed(3)}
-Standard error: ${r.se.toFixed(3)}
-95% CI: [${loText}, ${hiText}]
-${significance}
-    </title>
-  </circle>`;
+  <circle
+    class="estimate-dot"
+    data-index="${i}"
+    cx="${x(r.estimate)}"
+    cy="${y}"
+    r="5.5"
+    fill="${colors[r.group]}"
+    stroke="#fff"
+    stroke-width="1.5"
+    style="cursor:pointer"
+  />
+`;
   });
   [-1.5,-1.0,-0.5,0,0.5].forEach(t => {
     markup += `<text x="${x(t)}" y="320" text-anchor="middle" font-size="12" fill="#72766f">${t.toFixed(1)}</text>`;

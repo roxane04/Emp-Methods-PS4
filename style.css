@@ -139,3 +139,28 @@ details p { margin-bottom:0; }
   .cards { grid-template-columns:1fr; }
   .student-grid { grid-template-columns:repeat(8,minmax(18px,1fr)); }
 }
+/* Compact coefficient tooltip */
+
+.chart-tooltip {
+  position: absolute;
+  display: none;
+  z-index: 10;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 11px;
+  box-shadow: 0 4px 12px rgba(35, 38, 34, .10);
+  pointer-events: none;
+  font-size: .76rem;
+  line-height: 1.6;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.chart-tooltip.visible {
+  display: block;
+}
+
+.chart-tooltip strong {
+  font-weight: 600;
+}
